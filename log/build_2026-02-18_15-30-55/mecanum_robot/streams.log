@@ -1,0 +1,24 @@
+[1.527s] Invoking command in '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot': PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build --no-deps symlink_data
+[2.156s] running develop
+[2.569s] running egg_info
+[2.569s] creating mecanum_robot.egg-info
+[2.569s] writing mecanum_robot.egg-info/PKG-INFO
+[2.570s] writing dependency_links to mecanum_robot.egg-info/dependency_links.txt
+[2.570s] writing entry points to mecanum_robot.egg-info/entry_points.txt
+[2.570s] writing requirements to mecanum_robot.egg-info/requires.txt
+[2.570s] writing top-level names to mecanum_robot.egg-info/top_level.txt
+[2.571s] writing manifest file 'mecanum_robot.egg-info/SOURCES.txt'
+[2.575s] reading manifest file 'mecanum_robot.egg-info/SOURCES.txt'
+[2.576s] writing manifest file 'mecanum_robot.egg-info/SOURCES.txt'
+[2.579s] running build_ext
+[2.579s] Creating /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum-robot.egg-link (link to .)
+[2.582s] Installing mecanum_robot script to /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/mecanum_robot
+[2.582s] 
+[2.582s] Installed /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot
+[2.582s] running symlink_data
+[2.583s] creating /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/share/ament_index
+[2.583s] creating /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/share/ament_index/resource_index
+[2.583s] creating /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/share/ament_index/resource_index/packages
+[2.583s] symbolically linking /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/resource/mecanum_robot -> /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/share/ament_index/resource_index/packages
+[2.583s] symbolically linking /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/package.xml -> /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/share/mecanum_robot
+[2.670s] Invoked command in '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot' returned '0': PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build --no-deps symlink_data

@@ -1,0 +1,52 @@
+[0.000000] (-) TimerEvent: {}
+[0.000872] (mecanum_robot) JobQueued: {'identifier': 'mecanum_robot', 'dependencies': OrderedDict()}
+[0.001740] (mecanum_robot) JobStarted: {'identifier': 'mecanum_robot'}
+[0.100156] (-) TimerEvent: {}
+[0.200993] (-) TimerEvent: {}
+[0.301614] (-) TimerEvent: {}
+[0.402233] (-) TimerEvent: {}
+[0.502849] (-) TimerEvent: {}
+[0.603468] (-) TimerEvent: {}
+[0.704124] (-) TimerEvent: {}
+[0.804957] (-) TimerEvent: {}
+[0.905596] (-) TimerEvent: {}
+[1.006209] (-) TimerEvent: {}
+[1.107030] (-) TimerEvent: {}
+[1.207595] (-) TimerEvent: {}
+[1.308193] (-) TimerEvent: {}
+[1.408774] (-) TimerEvent: {}
+[1.497429] (mecanum_robot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/mecanum_robot', 'build', '--build-base', '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build', 'install', '--record', '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/rob1/eeng_462/lab2/lab2/src/mecanum_robot', 'env': {'USER': 'rob1', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/rob1', 'OLDPWD': '/home/rob1', 'LESS': '-R', 'DESKTOP_SESSION': 'i3', 'ZSH': '/home/rob1/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'SYSTEMD_EXEC_PID': '1828', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_colcon_cd_root': '/opt/ros/humble/', 'ROS_DISTRO': 'humble', 'COLCON_PREFIX_PATH': '/home/rob1/eeng_462/lab2/lab2/install', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'rob1', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'XDG_SESSION_ID': '2', 'USERNAME': 'rob1', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/home/rob1/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/5ba40079_3003_4438_80f6_7a3f6f7f39d4', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'i3', 'XDG_SESSION_DESKTOP': 'i3', 'GNOME_TERMINAL_SERVICE': ':1.45', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot:/opt/ros/humble', 'ROS_DOMAIN_ID': '101', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'i3', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'QT_IM_MODULE': 'ibus', 'XDG_VTNR': '2', 'PWD': '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-i3:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/i3:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLUTTER_IM_MODULE': 'ibus', 'PYTHONPATH': '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'I3SOCK': '/run/user/1000/i3/ipc-socket.1859', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[1.508892] (-) TimerEvent: {}
+[1.609404] (-) TimerEvent: {}
+[1.709936] (-) TimerEvent: {}
+[1.810449] (-) TimerEvent: {}
+[1.911012] (-) TimerEvent: {}
+[2.011495] (-) TimerEvent: {}
+[2.063247] (mecanum_robot) StdoutLine: {'line': b'running egg_info\n'}
+[2.064721] (mecanum_robot) StdoutLine: {'line': b'writing ../../build/mecanum_robot/mecanum_robot.egg-info/PKG-INFO\n'}
+[2.065261] (mecanum_robot) StdoutLine: {'line': b'writing dependency_links to ../../build/mecanum_robot/mecanum_robot.egg-info/dependency_links.txt\n'}
+[2.065608] (mecanum_robot) StdoutLine: {'line': b'writing entry points to ../../build/mecanum_robot/mecanum_robot.egg-info/entry_points.txt\n'}
+[2.065903] (mecanum_robot) StdoutLine: {'line': b'writing requirements to ../../build/mecanum_robot/mecanum_robot.egg-info/requires.txt\n'}
+[2.066105] (mecanum_robot) StdoutLine: {'line': b'writing top-level names to ../../build/mecanum_robot/mecanum_robot.egg-info/top_level.txt\n'}
+[2.070389] (mecanum_robot) StdoutLine: {'line': b"reading manifest file '../../build/mecanum_robot/mecanum_robot.egg-info/SOURCES.txt'\n"}
+[2.070858] (mecanum_robot) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[2.072183] (mecanum_robot) StdoutLine: {'line': b"writing manifest file '../../build/mecanum_robot/mecanum_robot.egg-info/SOURCES.txt'\n"}
+[2.072397] (mecanum_robot) StdoutLine: {'line': b'running build\n'}
+[2.072575] (mecanum_robot) StdoutLine: {'line': b'running build_py\n'}
+[2.072790] (mecanum_robot) StdoutLine: {'line': b'copying mecanum_robot/mecanum_robot.py -> /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build/lib/mecanum_robot\n'}
+[2.073462] (mecanum_robot) StdoutLine: {'line': b'running install\n'}
+[2.074153] (mecanum_robot) StdoutLine: {'line': b'running install_lib\n'}
+[2.075741] (mecanum_robot) StdoutLine: {'line': b'copying /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build/lib/mecanum_robot/mecanum_robot.py -> /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot\n'}
+[2.077009] (mecanum_robot) StdoutLine: {'line': b'byte-compiling /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot/mecanum_robot.py to mecanum_robot.cpython-310.pyc\n'}
+[2.078386] (mecanum_robot) StdoutLine: {'line': b'running install_data\n'}
+[2.078687] (mecanum_robot) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.082588] (mecanum_robot) StdoutLine: {'line': b"removing '/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[2.083348] (mecanum_robot) StdoutLine: {'line': b'Copying ../../build/mecanum_robot/mecanum_robot.egg-info to /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot-0.0.0-py3.10.egg-info\n'}
+[2.085466] (mecanum_robot) StdoutLine: {'line': b'running install_scripts\n'}
+[2.111610] (-) TimerEvent: {}
+[2.129069] (mecanum_robot) StdoutLine: {'line': b'Installing mecanum_robot script to /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/mecanum_robot\n'}
+[2.129992] (mecanum_robot) StdoutLine: {'line': b"writing list of installed files to '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/install.log'\n"}
+[2.197417] (mecanum_robot) CommandEnded: {'returncode': 0}
+[2.211760] (-) TimerEvent: {}
+[2.235814] (mecanum_robot) JobEnded: {'identifier': 'mecanum_robot', 'rc': 0}
+[2.238144] (-) EventReactorShutdown: {}

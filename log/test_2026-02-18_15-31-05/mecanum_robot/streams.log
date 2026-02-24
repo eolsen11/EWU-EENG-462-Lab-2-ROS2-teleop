@@ -1,0 +1,22 @@
+[0.631s] Invoking command in '/home/rob1/eeng_462/lab2/lab2/src/mecanum_robot': AMENT_PREFIX_PATH=/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/pytest.xml --junit-prefix=mecanum_robot -o cache_dir=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[1.314s] [1m============================= test session starts ==============================[0m
+[1.314s] platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+[1.325s] cachedir: /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/.pytest_cache
+[1.325s] rootdir: /home/rob1/eeng_462/lab2/lab2/src/mecanum_robot
+[1.325s] plugins: ament-lint-0.12.14, ament-flake8-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.13, ament-xmllint-0.12.14, launch-testing-1.0.13, ament-copyright-0.12.14, colcon-core-0.20.1, cov-3.0.0
+[1.503s] [1mcollecting ... [0m[1m
+[1.503s] collected 3 items                                                              [0m
+[1.503s] 
+[1.516s] test/test_copyright.py [33ms[0m[32m                                                 [ 33%][0m
+[1.700s] test/test_flake8.py [32m.[0m[33m                                                    [ 66%][0m
+[1.751s] test/test_pep257.py [32m.[0m[33m                                                    [100%][0m
+[1.751s] 
+[1.751s] [33m=============================== warnings summary ===============================[0m
+[1.751s] test/test_flake8.py::test_flake8
+[1.752s] test/test_flake8.py::test_flake8
+[1.752s]   Warning: SelectableGroups dict interface is deprecated. Use select.
+[1.752s] 
+[1.752s] -- Docs: https://docs.pytest.org/en/stable/warnings.html
+[1.752s] - generated xml file: /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/pytest.xml -
+[1.752s] [33m=================== [32m2 passed[0m, [33m[1m1 skipped[0m, [33m[1m2 warnings[0m[33m in 0.44s[0m[33m ===================[0m
+[1.940s] Invoked command in '/home/rob1/eeng_462/lab2/lab2/src/mecanum_robot' returned '0': AMENT_PREFIX_PATH=/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot:${AMENT_PREFIX_PATH} PYTEST_ADDOPTS=--tb=short --junit-xml=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/pytest.xml --junit-prefix=mecanum_robot -o cache_dir=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest

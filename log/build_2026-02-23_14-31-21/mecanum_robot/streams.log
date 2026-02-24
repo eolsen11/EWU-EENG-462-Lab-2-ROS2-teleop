@@ -1,0 +1,25 @@
+[1.473s] Invoking command in '/home/rob1/eeng_462/lab2/lab2/src/mecanum_robot': PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mecanum_robot build --build-base /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build install --record /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/install.log --single-version-externally-managed install_data
+[2.027s] running egg_info
+[2.028s] writing ../../build/mecanum_robot/mecanum_robot.egg-info/PKG-INFO
+[2.029s] writing dependency_links to ../../build/mecanum_robot/mecanum_robot.egg-info/dependency_links.txt
+[2.029s] writing entry points to ../../build/mecanum_robot/mecanum_robot.egg-info/entry_points.txt
+[2.029s] writing requirements to ../../build/mecanum_robot/mecanum_robot.egg-info/requires.txt
+[2.029s] writing top-level names to ../../build/mecanum_robot/mecanum_robot.egg-info/top_level.txt
+[2.034s] reading manifest file '../../build/mecanum_robot/mecanum_robot.egg-info/SOURCES.txt'
+[2.034s] adding license file 'LICENSE'
+[2.035s] writing manifest file '../../build/mecanum_robot/mecanum_robot.egg-info/SOURCES.txt'
+[2.036s] running build
+[2.036s] running build_py
+[2.036s] copying mecanum_robot/mecanum_robot.py -> /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build/lib/mecanum_robot
+[2.037s] running install
+[2.037s] running install_lib
+[2.039s] copying /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build/lib/mecanum_robot/mecanum_robot.py -> /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot
+[2.040s] byte-compiling /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot/mecanum_robot.py to mecanum_robot.cpython-310.pyc
+[2.042s] running install_data
+[2.042s] running install_egg_info
+[2.046s] removing '/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[2.046s] Copying ../../build/mecanum_robot/mecanum_robot.egg-info to /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum_robot-0.0.0-py3.10.egg-info
+[2.048s] running install_scripts
+[2.091s] Installing mecanum_robot script to /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/mecanum_robot
+[2.092s] writing list of installed files to '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/install.log'
+[2.162s] Invoked command in '/home/rob1/eeng_462/lab2/lab2/src/mecanum_robot' returned '0': PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mecanum_robot build --build-base /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build install --record /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/install.log --single-version-externally-managed install_data

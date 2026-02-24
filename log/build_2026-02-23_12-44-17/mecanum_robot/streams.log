@@ -1,0 +1,17 @@
+[1.570s] Invoking command in '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot': PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build --no-deps symlink_data
+[2.172s] running develop
+[2.567s] running egg_info
+[2.567s] writing mecanum_robot.egg-info/PKG-INFO
+[2.567s] writing dependency_links to mecanum_robot.egg-info/dependency_links.txt
+[2.568s] writing entry points to mecanum_robot.egg-info/entry_points.txt
+[2.568s] writing requirements to mecanum_robot.egg-info/requires.txt
+[2.568s] writing top-level names to mecanum_robot.egg-info/top_level.txt
+[2.573s] reading manifest file 'mecanum_robot.egg-info/SOURCES.txt'
+[2.574s] writing manifest file 'mecanum_robot.egg-info/SOURCES.txt'
+[2.577s] running build_ext
+[2.578s] Creating /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages/mecanum-robot.egg-link (link to .)
+[2.580s] Installing mecanum_robot script to /home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/mecanum_robot
+[2.580s] 
+[2.581s] Installed /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot
+[2.581s] running symlink_data
+[2.663s] Invoked command in '/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot' returned '0': PYTHONPATH=/home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rob1/eeng_462/lab2/lab2/install/mecanum_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rob1/eeng_462/lab2/lab2/build/mecanum_robot/build --no-deps symlink_data
